@@ -3,82 +3,124 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Au-Informatik – Play. Feel.</title>
-  <meta name="description" content="Au-Informatik: Play – Mobile Games wie AU! Prank the Teacher; Feel – Cozy Places und Wellbeing auf Social Media.">
+  <title>Au-Informatik – Welten, die zum Spielen einladen</title>
+  <meta name="description" content="Au-Informatik baut Spiele mit eigenen Figuren – gebaut mit KI, entschieden von Menschen.">
   <meta property="og:title" content="Au-Informatik">
-  <meta property="og:description" content="Mobile Games und Cozy Places.">
+  <meta property="og:description" content="Wir schaffen Welten, die zum Spielen einladen.">
   <meta property="og:url" content="https://au-informatik.com/">
   <meta property="og:type" content="website">
   <link rel="alternate" hreflang="de" href="https://au-informatik.com/">
   <link rel="alternate" hreflang="en" href="https://au-informatik.com/en/">
   <link rel="icon" href="favicon.png">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
-  <link rel="stylesheet" href="stil.css">
+  <link rel="preload" href="schrift/PlusJakartaSans-800.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="start.css">
 </head>
 <body>
-<main class="breit">
-  <header>
-    <a class="logo firma" href="index.html"><b>Au</b>-Informatik</a>
-    <nav>
-      <a href="index.html" aria-current="page">Start</a>
-      <a href="#bereiche">Bereiche</a>
+<header class="kopf">
+  <div class="rahmen">
+    <a class="wortmarke" href="index.html">Au-Informatik</a>
+    <nav class="navi" aria-label="Hauptnavigation">
+      <a href="#spiele">Spiele</a>
+      <a href="#prinzipien">Prinzipien</a>
       <a href="#kontakt">Kontakt</a>
-      <a href="impressum.html">Impressum</a>
     </nav>
-    <a class="sprache" href="en/index.html" hreflang="en">English</a>
-  </header>
+    <span class="sprache"><b>DE</b> | <a href="en/index.html" hreflang="en" lang="en">EN</a></span>
+  </div>
+</header>
 
-  <section class="firma-held">
-    <h1>Play. <em>Feel.</em></h1>
-    <p>Au-Informatik macht digitale Inhalte, die Freude machen: freche Mobile Games mit eigenen Comicfiguren und Cozy Places auf Social Media, die gut tun.</p>
+<main>
+  <section class="auftakt">
+    <div class="rahmen">
+      <div>
+        <h1>Wir schaffen Welten, die zum Spielen einladen.</h1>
+        <p class="zeile">Spiele mit eigenen Figuren. Gebaut mit KI. Entschieden von Menschen.</p>
+        <a class="knopf" href="#spiele">Spiel entdecken</a>
+      </div>
+      <div class="telefon">
+        <img src="bilder/start-menue-de.webp" width="720" height="1561" alt="Hauptmenü von AU! Prank the Teacher: der Klassenclown jubelt vor dem Schulhaus, darunter der Knopf «Spielen».">
+      </div>
+    </div>
   </section>
 
-  <section id="bereiche">
-    <div class="saeulen zwei">
-      <article class="saeule spiel">
-        <div class="kopf"><span class="marke">AU!</span><img src="bilder/figur-jubel.webp" alt="" width="255" height="520"></div>
-        <div class="inhalt">
-          <p class="bereich">Play · Mobile Games</p>
-          <h3>AU! Prank the Teacher</h3>
-          <p>Das freche Comic-Wurfspiel für iPhone: Streiche im Klassenzimmer auslösen, ohne erwischt zu werden – von der Primarschule bis zur Uni.</p>
-          <span class="status">Im App Store</span>
+  <section class="welten" aria-labelledby="welten-titel">
+    <div class="rahmen">
+      <h2 class="abschnitt-titel" id="welten-titel">Unsere Welten</h2>
+      <p class="abschnitt-zeile">Jede Welt hat ihre Farbe. Gebaut wird überall gleich: in kleinen Schritten, mit KI und mit klarer Freigabe.</p>
+      <div class="karten">
+        <article class="karte play">
+          <span class="etikett">Play <span class="status aktiv">Aktiv</span></span>
+          <div class="inhalt">
+            <div>
+              <h3>Mobile Games</h3>
+              <p>Comic-Spiele mit eigenen Figuren, kurz und frech, für alle, die zwischendurch lachen wollen. Das erste ist im App Store: AU! Prank the Teacher.</p>
+            </div>
+            <img src="bilder/start-musikzimmer-de.webp" width="600" height="624" alt="" loading="lazy">
+          </div>
+          <p class="weiter"><a href="#spiele">Zum Spiel →</a></p>
+        </article>
+        <article class="karte feel">
+          <span class="etikett">Feel <span class="status">In Vorbereitung</span></span>
+          <h3>Wohlfühlorte</h3>
+          <p>Ruhige Orte und kleine Gewohnheiten für mehr Wohlbefinden – kurz, alltagstauglich und auf Social Media.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="spiel" id="spiele" aria-labelledby="spiel-titel">
+    <div class="rahmen">
+      <div class="telefon">
+        <img src="bilder/start-stuhlkreis-de.webp" width="720" height="1561" alt="Eine Runde im Stuhlkreis: Die Lehrerin steht in der Mitte, der Klassenclown zielt von unten." loading="lazy">
+      </div>
+      <div>
+        <span class="etikett" style="--farbe: var(--rot)">Play · iPhone</span>
+        <h2 id="spiel-titel">AU! Prank the Teacher</h2>
+        <p>Das freche Comic-Wurfspiel: Streiche im Klassenzimmer auslösen, ohne erwischt zu werden – von der Primarschule bis zur Uni.</p>
+        <ul>
+          <li>Zielen, werfen, treffen – und unschuldig schauen, bevor sich die Lehrperson umdreht.</li>
+          <li>Jeder Raum hat eigene Streiche, vom Stuhlkreis bis zum Hörsaal.</li>
+          <li>Kurze Runden, ein Zeugnis nach jeder Runde, eine Bestenliste.</li>
+        </ul>
+        <div class="knoepfe">
+          <a class="knopf app-store" href="https://apps.apple.com/app/id6805339913">Im App Store laden</a>
+          <a class="knopf leise" href="spiel.html">Mehr zum Spiel</a>
         </div>
-        <p class="weiter"><a href="spiel.html">Zum Spiel →</a></p>
-      </article>
-      <article class="saeule wohl">
-        <div class="kopf"><span class="marke">Feel</span><span class="zeichen-gross" aria-hidden="true">🌱</span></div>
-        <div class="inhalt">
-          <p class="bereich">Feel · Wellbeing</p>
-          <h3>Cozy Places &amp; Wellbeing</h3>
-          <p>Wohlfühlorte, Micro-Habits und Life-Hacks für persönliches Wohlbefinden – kurz, alltagstauglich und auf Social Media.</p>
-          <span class="status">Im Aufbau</span>
-        </div>
-        <p class="weiter" aria-hidden="true"></p>
-      </article>
+      </div>
     </div>
   </section>
 
-  <section class="block">
-    <h2>Wie wir arbeiten</h2>
-    <div class="grundsaetze">
-      <div class="karte"><h3>Klein und schnell</h3><p>Ein kleines Team mit moderner Werkzeugkette: Neues erscheint regelmässig, Rückmeldungen fliessen direkt ein.</p></div>
-      <div class="karte"><h3>Datensparsam</h3><p>Kein Werbe-Tracking, Dienste mit Sitz in Europa, so wenig Daten wie möglich. Details in der <a href="datenschutz.html">Datenschutzerklärung</a>.</p></div>
-      <div class="karte"><h3>Gemacht in Zürich</h3><p>Entwickelt in der Schweiz, mit Blick auf Qualität, Zugänglichkeit und faire Angebote.</p></div>
+  <section class="bauen" id="prinzipien" aria-labelledby="bauen-titel">
+    <div class="rahmen">
+      <h2 class="abschnitt-titel" id="bauen-titel">So bauen wir</h2>
+      <p class="abschnitt-zeile">KI macht uns schnell. Menschen entscheiden, was gut genug ist.</p>
+      <ol class="schritte">
+        <li><span class="nr">01</span><h3>Konzept</h3><p>Jede Idee beginnt mit einem klaren Konzept: für wen, welches Gefühl, welche Risiken. Gebaut wird erst, wenn es trägt.</p></li>
+        <li><span class="nr">02</span><h3>Agentenarbeit</h3><p>KI-Agenten schreiben Code, malen Bilder und testen automatisch – in klar abgegrenzten Paketen, auch über Nacht.</p></li>
+        <li><span class="nr">03</span><h3>Qualitätsprüfung</h3><p>Sieben simulierte Fachrollen – von Spieler bis Recht – prüfen jedes Design, bevor Code entsteht. Tests mit echten Spielern entscheiden, welcher Prototyp weiterkommt.</p></li>
+        <li><span class="nr">04</span><h3>Menschliche Freigabe</h3><p>Was veröffentlicht wird, gibt ein Mensch frei: jedes Update, jede Einreichung im Store, jede Ausgabe.</p></li>
+      </ol>
+      <p class="leitplanken">Kostendach<span>·</span>Abbruchregel<span>·</span>Human in the Loop</p>
+      <div class="prinzipien">
+        <div><h3>Datensparsam</h3><p>Keine Werbung und kein Tracking über andere Apps hinweg. Fehlerberichte und anonyme Statistik werden in der EU gespeichert. Details in der <a href="datenschutz.html">Datenschutzerklärung</a>.</p></div>
+        <div><h3>Für alle Spielerinnen und Spieler</h3><p>Frech, aber nicht gemein. Spielbar mit einer Hand, mit Rücksicht auf Zugänglichkeit.</p></div>
+        <div><h3>Gemacht in Zürich</h3><p>Entwickelt in der Schweiz, für Spielerinnen und Spieler auf der ganzen Welt.</p></div>
+      </div>
     </div>
   </section>
 
-  <section class="block" id="kontakt">
-    <h2>Kontakt</h2>
-    <div class="karte">
-      <p style="margin:0"><strong>Au-Informatik</strong> · <a href="mailto:info@au-informatik.com">info@au-informatik.com</a><br>
-      Support für AU!: <a href="support.html">Support-Seite</a> · Angaben zum Anbieter: <a href="impressum.html">Impressum</a></p>
-    </div>
-  </section>
-
-  <footer>
-    <span>© 2026 Au-Informatik · Zürich</span>
-    <span><a href="support.html">Support</a> · <a href="datenschutz.html">Datenschutz</a> · <a href="impressum.html">Impressum</a> · <a href="en/index.html" hreflang="en">English</a></span>
-  </footer>
 </main>
+
+<footer class="fuss">
+  <div class="rahmen">
+    <span id="kontakt">© Au-Informatik, Zürich · <a href="mailto:info@au-informatik.com">info@au-informatik.com</a></span>
+    <nav aria-label="Rechtliches">
+      <a href="support.html">Support</a>
+      <a href="datenschutz.html">Datenschutz</a>
+      <a href="impressum.html">Impressum</a>
+      <a href="en/index.html" hreflang="en" lang="en">English</a>
+    </nav>
+  </div>
+</footer>
 </body>
 </html>
